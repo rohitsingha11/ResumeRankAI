@@ -1,0 +1,24 @@
+
+.env
+.venv/
+__pycache__/
+*.py[cod]
+recruitment.db
+# React / Node
+node_modules/
+dist/
+build/
+
+# PyCharm
+.idea/
+
+# Uploaded resumes
+uploads/resumes/
+backend/uploads/resumes/
+
+# Logs
+*.log
+
+# Other databases
+*.db
+*.sqlite3
